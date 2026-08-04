@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "helvetica neue";
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.signin {
+  height: 100vh;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../images/36d39247289fa60ad6c51a6d5b29f7cc.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* backdrop-filter: blur(1px); */
+  padding: 20px;
+}
+
+.signin img {
+  margin-top: 30px;
+  margin-left: 50px;
+  height: 45px;
+  width: 120px;
+  display: flex;
+  align-items: center;
+  justify-items: left;
+}
+
+.signin-form {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding-left: 40px;
+  margin: auto;
+  height: 430px;
+  width: 330px;
+  background-color: rgba(7, 7, 7, 0.65);
+}
+
+h1 {
+  margin-top: 50px;
+}
+
+.signin input {
+  /* margin-top: 15px; */
+  height: 40px;
+  width: 250px;
+  border-radius: 4px;
+  padding-left: 12px;
+}
+
+#form-input {
+  margin-top: 10px;
+}
+
+#form-input2 {
+  margin-top: 10px;
+}
+
+.signin button {
+  margin-top: 15px;
+  height: 40px;
+  width: 250px;
+  border-radius: 4px;
+  background-color: red;
+  color: white;
+  font-size: large;
+  font-weight: 600;
+}
+
+.signup {
+  margin-top: 60px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.signin-a {
+  color: rgb(143, 141, 141);
+}
+
+.form-help p {
+  color: rgb(143, 141, 141);
+  padding-right: 40px;
+}
+
+.footer-1 {
+  font-size: small;
+  color: rgb(143, 141, 141);
+}
+
+.footer-1a a {
+  color: rgb(25, 95, 153);
+  font-size: small;
+}
+
+.form-help {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.remember input {
+  height: 18px;
+  width: 18px;
+}
+
+.remember label {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(143, 141, 141);
+}
