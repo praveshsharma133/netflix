@@ -37,11 +37,13 @@ function Home() {
     return () => clearInterval(interval);
   }, []);
 
+  
+
   return (
     <div className="home">
       <Navbar />
       <div className="hero">
-        <NavLink to="/player">
+        <NavLink to="">
           <img src={bannerImages[data].src} alt="" className="hero-banner" />
         </NavLink>
         <div className="hero-caption">
