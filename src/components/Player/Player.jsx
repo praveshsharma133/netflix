@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import "./player.css";
+// import "./player.css";
 
 function Player() {
   const navigate = useNavigate();
@@ -13,16 +13,16 @@ function Player() {
     type: "",
   });
 
-  const options = {
-    method: "GET",
-    headers: {
-      accept: "application/json",
-      Authorization:
-        "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI0NzdmMTZkMGJhYzE0MWM3MmY4NmVjM2I2MGE1OTZmNSIsIm5iZiI6MTc4MjYyNDUyNC42MzM5OTk4LCJzdWIiOiI2YTQwYjEwY2NkZmUyYWNlNDUyMDQyNTAiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.7NaSWKfDOiiwX81K9_ulSUn5rQ8TlPX5WjpJ0Q7Q27o",
-    },
-  };
-
   useEffect(() => {
+    const options = {
+      method: "GET",
+      headers: {
+        accept: "application/json",
+        Authorization:
+          "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI0NzdmMTZkMGJhYzE0MWM3MmY4NmVjM2I2MGE1OTZmNSIsIm5iZiI6MTc4MjYyNDUyNC42MzM5OTk4LCJzdWIiOiI2YTQwYjEwY2NkZmUyYWNlNDUyMDQyNTAiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.7NaSWKfDOiiwX81K9_ulSUn5rQ8TlPX5WjpJ0Q7Q27o",
+      },
+    };
+
     fetch(
       `https://api.themoviedb.org/3/movie/${id}/videos?language=en-US`,
       options,
@@ -30,7 +30,7 @@ function Player() {
       .then((res) => res.json())
       .then((res) => setApiData(res.results[0]))
       .catch((err) => console.error(err));
-  }, []);
+  }, [id]);
 
   return (
     <div className="player">

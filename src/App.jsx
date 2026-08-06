@@ -1,12 +1,12 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import "./App.css";
-import Home from "./components/Home/Home";
-import Login from "./components/Login/Login";
-import Signin from "./components/signin/Signin";
+import Home from "./components/Home/Home.jsx";
+import Login from "./components/Login/Login.jsx";
+import Signin from "./components/signin/Signin.jsx";
 import { onAuthStateChanged } from "firebase/auth";
 import { useEffect, useState } from "react";
-import { auth } from "./Firebase";
-import Player from "./components/Player/Player";
+import { auth } from "./Firebase.js";
+import Player from "./components/Player/Player.jsx";
 
 function App() {
   const [user, setUser] = useState(null);

@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import "./navbar.css";
-import { logout } from "../../Firebase";
+import { logout } from "../../Firebase.js";
 
 function Navbar() {
   const navRef = useRef();

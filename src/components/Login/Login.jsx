@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import "./login.css";
 import { NavLink, useNavigate } from "react-router-dom";
-import { auth, signup } from "../../Firebase";
+import { auth, signup } from "../../Firebase.js";
 import { onAuthStateChanged } from "firebase/auth";
 
 function Login() {
@@ -10,7 +10,7 @@ function Login() {
   const [password, setPassword] = useState("");
 
   const user_auth = async (e) => {
-    e.preventDefault;
+    e.preventDefault();
     await signup(email, password);
   };
 

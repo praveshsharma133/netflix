@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import Navbar from "../Navbar/Navbar";
+import Navbar from "../Navbar/Navbar.jsx";
 import "./home.css";
 import Banner from "../images/banner1.png";
 import Banner2 from "../images/banner2.png";
